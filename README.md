@@ -92,8 +92,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdwikurniawan976&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdwikurniawan976&layout=compact&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mdwkrnwn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdwkrnwn&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 
 <p align="center">
@@ -115,7 +115,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdwikurniawan976&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=mdwkrnwn&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 <p align="center">
