@@ -1,123 +1,166 @@
-# Hi, I'm Dwi Kurniawan 👋
 
-🎓 **Informatics Engineering Student** at **State Polytechnic of Malang**
 
-> *Building things, learning continuously, and turning ideas into real applications.*
+\<div align="center">
 
----
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=200&section=header&text=Dwi%20Kurniawan&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Informatics%20Engineering%20Student%20%7C%20Software%20Developer&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:6C63FF\&height=200\&section=header\&text=Dwi%20Kurniawan\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&desc=Informatics%20Engineering%20Student%20%7C%20Software%20Developer\&descAlignY=60\&animation=twinkling)" width="100%" />
 
-## 🌐 Connect With Me
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=8B9EFF&center=true&vCenter=true&width=650&lines=Building+things%2C+learning+continuously;Turning+ideas+into+real+applications;Exploring+Frontend+%26+Backend+Development;Always+curious.+Always+building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=3000\&pause=1000\&color=8B9EFF\&center=true\&vCenter=true\&width=650\&lines=Building+things%2C+learning+continuously;Turning+ideas+into+real+applications;Exploring+Frontend+%26+Backend+Development;Always+curious.+Always+building)." alt="Typing SVG" /> \</a>
 
-<p align="left">
-  <a href="https://instagram.com/mdw.krnwn">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/m-dwi-kurniawan-1bb0a229/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://tiktok.com/@mdw.krnwn">
-    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
-  </a>
-</p>
+\<br/>
+
+\<a href="[https://github.com/mdwkrnwn](https://github.com/mdwkrnwn)"> \<img src="[https://img.shields.io/badge/GitHub-mdwkrnwn-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-mdwkrnwn-181717?style=for-the-badge\&logo=github)" /> \</a> \<a href="[https://www.linkedin.com/in/m-dwi-kurniawan-1bb0a229/](https://www.linkedin.com/in/m-dwi-kurniawan-1bb0a229/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="[https://instagram.com/mdw.krnwn](https://instagram.com/mdw.krnwn)"> \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" /> \</a>
+
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## `$ whoami`
 
-### 💻 Languages
+```javascript
+const developer = {
+    name: "Dwi Kurniawan",
+    username: "mdwkrnwn",
+    education: "Informatics Engineering",
+    university: "State Polytechnic of Malang",
+    interests: [
+        "Software Engineering",
+        "Web Development",
+        "Backend Development",
+        "UI/UX & System Design"
+    ],
+    mindset: "Build. Learn. Improve. Repeat."
+};
+```
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-</p>
+I'm an Informatics Engineering student passionate about building practical applications and exploring how technology can solve real-world problems.
 
-### ⚡ Frameworks & Libraries
+I enjoy working across the development process — from designing interfaces and structuring databases to implementing application logic and deploying projects.
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-</p>
-
-
-### 🗄️ Database & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-</p>
-
-### 🔧 Tools & Development
-
-<p>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge&logo=laragon&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-### 🎨 Design & Productivity
-
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
-</p>
-
-### 🔌 Other
-
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
-</p>
+Currently focused on improving my software engineering skills, building meaningful projects, and learning through hands-on experience.
 
 ---
 
-## 📊 GitHub Stats
+## `$ tech-stack`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdwkrnwn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdwkrnwn&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
+### Languages
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mdwkrnwn&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=java,js,html,css,php,cs,kotlin&theme=dark](https://skillicons.dev/icons?i=java,js,html,css,php,cs,kotlin\&theme=dark)" /> \</p>
 
----
+### Frameworks & Libraries
 
----
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,dotnet,wordpress&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,dotnet,wordpress\&theme=dark)" /> \</p>
 
-## 🎯 Goals
+### Database & Backend
 
-* 🚀 Become a **Software Engineer**
-* 🌐 Build scalable and useful web applications
-* 🗄️ Improve database design and backend development
-* 🧠 Keep learning modern technologies
-* 🏆 Participate in more software development competitions
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=mysql,mariadb,postgres,sqlite,supabase&theme=dark](https://skillicons.dev/icons?i=mysql,mariadb,postgres,sqlite,supabase\&theme=dark)" /> \</p>
+
+### Tools & Workflow
+
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma,arduino,laragon&theme=dark](https://skillicons.dev/icons?i=vscode,visualstudio,git,github,figma,arduino,laragon\&theme=dark)" />
+\</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdwkrnwn&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+## `$ featured-projects`
 
-<p align="center">
-  <i>Thanks for visiting my profile! ⭐</i>
-</p>
+\<table>
+\<tr>
+\<td width="50%">
+
+### 🌐 JEJAKPUBLIK / RESIK.ID
+
+Public infrastructure and environmental reporting platform.
+
+- Public reporting system
+- Admin dashboard
+- Report verification & tracking
+- Mapping and analytics
+
+\</td>
+\<td width="50%">
+
+### 💻 Personal Portfolio
+
+An interactive portfolio showcasing my developer journey.
+
+- Minimal editorial design
+- Interactive developer terminal
+- Project showcase
+- Responsive UI
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%">
+
+### 🔗 Developer Linktree
+
+A centralized digital identity and developer link hub.
+
+- Personal branding
+- Social media integration
+- Modern responsive interface
+
+\</td>
+\<td width="50%">
+
+### 📚 StudyFlow
+
+A learning-oriented project exploring modern web development.
+
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Dashboard interface
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## `$ github-stats`
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=mdwkrnwn&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=mdwkrnwn\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="170" />
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mdwkrnwn&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mdwkrnwn\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" />
+
+\<img src="[https://streak-stats.demolab.com?user=mdwkrnwn&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mdwkrnwn\&theme=tokyonight\&hide_border=true)" width="90%" />
+
+\</div>
+
+---
+
+## `$ contribution-activity`
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/mdwkrnwn/mdwkrnwn/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/mdwkrnwn/mdwkrnwn/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake Animation" />
+
+\</div>
+
+---
+
+## `$ current-focus`
+
+- 🚀 Becoming a better Software Engineer
+- 🌐 Building scalable and useful web applications
+- 🗄️ Improving database design and backend architecture
+- 🎨 Creating clean and interactive user interfaces
+- 🧠 Exploring modern technologies and development practices
+- 🏆 Participating in software development competitions
+
+---
+
+\<div align="center">
+
+### *"The best way to learn is to build something."*
+
+\<img src="[https://komarev.com/ghpvc/?username=mdwkrnwn&label=PROFILE+VIEWS&color=6C63FF&style=flat-square](https://komarev.com/ghpvc/?username=mdwkrnwn\&label=PROFILE+VIEWS\&color=6C63FF\&style=flat-square)" />
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:6C63FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:141E30,50:243B55,100:6C63FF\&height=100\&section=footer)" width="100%" />
+
+\</div>
